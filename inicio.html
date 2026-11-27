@@ -12,14 +12,12 @@
 .view:target{display:block}
 body:not(:has(.view:target)) #inicio{display:block}
 body:has(#inicio:target) .nav [data-view="inicio"],
-body:has(#tienda:target) .nav [data-view="tienda"],
-body:has(#catalogo:target) .nav [data-view="catalogo"],
+body:has(#perfumes:target) .nav [data-view="catalogo"],
 body:has(#carrito:target) .nav [data-view="carrito"],
 body:has(#historia:target) .nav [data-view="historia"],
 body:has(#faq:target) .nav [data-view="faq"]{color:#e8c66f}
 body:has(#inicio:target) .nav [data-view="inicio"]:after,
-body:has(#tienda:target) .nav [data-view="tienda"]:after,
-body:has(#catalogo:target) .nav [data-view="catalogo"]:after,
+body:has(#perfumes:target) .nav [data-view="catalogo"]:after,
 body:has(#carrito:target) .nav [data-view="carrito"]:after,
 body:has(#historia:target) .nav [data-view="historia"]:after,
 body:has(#faq:target) .nav [data-view="faq"]:after{content:'';display:block;height:1px;background:#d9b75e;margin-top:8px}
