@@ -1,0 +1,5 @@
+FP PARFUMS — VERSIÓN CORREGIDA
+
+Para probar correctamente la navegación: descarga y descomprime todo este ZIP en una carpeta. Luego abre index.html o inicio.html en el navegador. Mantén todos los archivos HTML juntos en la misma carpeta.
+
+Cambios: navegación con enlaces explícitos entre páginas; Ayuda incluye contacto directo; Inicio ya no muestra precio, presentación ni envíos; esos datos quedan en Tienda y Catálogo.
